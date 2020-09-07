@@ -1,1 +1,0 @@
-Construction blocks add tons of new blocks to use for your buildings. Below you can find all the currently added blocks, items, and tools! Survival is not yet supported. There are many new blocks and features are coming!
